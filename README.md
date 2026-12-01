@@ -45,3 +45,7 @@ Get the files you need from the commit directory by the commit id and rewrite th
 
 Objectives
 The checkout command must be passed to the program together with the commit ID to indicate which commit should be used. If a commit with the given ID exists, the contents of the tracked file should be restored in accordance with this commit.
+
+## License
+
+Apache License 2.0, see [LICENSE](LICENSE).
